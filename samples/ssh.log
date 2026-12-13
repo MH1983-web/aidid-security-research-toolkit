@@ -1,0 +1,8 @@
+2026-12-13T08:00:00+00:00 lab-ssh sshd[100]: Failed password for invalid user admin from 192.0.2.10 port 50001 ssh2
+2026-12-13T08:00:10+00:00 lab-ssh sshd[100]: Connection closed by authenticating user admin 192.0.2.10 port 50001 [preauth]
+2026-12-13T08:00:20+00:00 lab-ssh sshd[101]: Failed password for admin from 192.0.2.10 port 50002 ssh2
+2026-12-13T08:00:40+00:00 lab-ssh sshd[102]: Failed password for root from 192.0.2.10 port 50003 ssh2
+2026-12-13T08:01:00+00:00 lab-ssh sshd[103]: Failed password for admin from 192.0.2.10 port 50004 ssh2
+2026-12-13T08:01:20+00:00 lab-ssh sshd[104]: Failed password for admin from 192.0.2.10 port 50005 ssh2
+2026-12-13T08:01:30+00:00 lab-ssh sshd[105]: Accepted publickey for admin from 192.0.2.10 port 50006 ssh2: ED25519 SHA256:SYNTHETIC
+2026-12-13T08:02:00+00:00 lab-ssh sshd[106]: Accepted publickey for analyst from 198.51.100.20 port 50100 ssh2: ED25519 SHA256:SYNTHETIC
