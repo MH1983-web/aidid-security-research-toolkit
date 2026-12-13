@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aidid-security-research-toolkit"
+version = "0.1.0"
+description = "Offline security research tools and reproducible synthetic labs"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Mohammad M Haque"}]
+dependencies = []
+
+[project.scripts]
+aidid-security = "aidid_security.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/MH1983-web/aidid-security-research-toolkit"
+
+[tool.setuptools.packages.find]
+include = ["aidid_security*"]
