@@ -1,4 +1,4 @@
-# AiDiD Security Research Toolkit
+# AiDiD Security Research Toolkit — Offline Python SOC Analysis
 
 [![Tests](https://github.com/MH1983-web/aidid-security-research-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/MH1983-web/aidid-security-research-toolkit/actions/workflows/ci.yml)
 
@@ -115,3 +115,19 @@ aidid-security --help
 ```
 
 No package has been published to PyPI. This is a small research toolkit, not a SIEM, vulnerability scanner, forensic acquisition tool, or incident-response automation platform. See [contributing](CONTRIBUTING.md), [security reporting](SECURITY.md), and the [MIT license](LICENSE).
+
+## Explore related public projects
+
+Choose by the task you want to practise. Each project documents its own prerequisites, evidence and limitations.
+
+| Project | What you can do |
+|---|---|
+| [Learn Kali tools](https://github.com/MH1983-web/kali-linux-hands-on-labs) | 18 tool guides, 8 local labs and repeatable checks |
+| [Practise Linux recovery](https://github.com/MH1983-web/aidid-linux-recovery-verifier) | Selected-file recovery, rollback and scoped verification |
+| [Learn AI training freelance work](https://github.com/MH1983-web/ai-training-freelance-starter-kit) | Annotation, response evaluation and an offline workbook |
+| [Clean CSV files privately](https://github.com/MH1983-web/csv-rescue) | A free browser app that works locally |
+| [Study post-quantum cryptography](https://github.com/MH1983-web/pqc-tls-learning-lab) | A roadmap and experiment design; no invented measurements |
+| [Fix Kali VM connectivity](https://github.com/MH1983-web/-kali-network-recovery-example-) | A Windows-host and VirtualBox diagnosis guide |
+| [Plan a VirtualBox lab](https://github.com/MH1983-web/virtualbox-network-playbook) | Networking choices, snapshots and verification |
+
+Found this useful? Star or share the project, and open an issue if a beginner step is unclear. Include the exact step, expected result and actual result using fictional data. Never post credentials, customer material or private repository content.
